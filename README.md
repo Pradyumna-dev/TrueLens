@@ -217,13 +217,19 @@ npm start
 - Real-Time News Monitoring
 
 ---
+## 📬 Contact
 
-## 👨‍💻 Author
-
-### Sai Pradyumna
-
-- GitHub: https://github.com/Pradyumna-dev
-- LeetCode: https://leetcode.com/u/Pradyumna_95/
+<p align="left">
+  <a href="https://github.com/Pradyumna-dev">
+    <img src="https://img.shields.io/badge/GitHub-Pradyumna--dev-181717?style=for-the-badge&logo=github" />
+  </a>
+  <a href="https://leetcode.com/u/Pradyumna_95/">
+    <img src="https://img.shields.io/badge/LeetCode-Pradyumna__95-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" />
+  </a>
+  <a href="mailto:saipradyumna730@gmail.com">
+    <img src="https://img.shields.io/badge/Email-saipradyumna730%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
+  </a>
+</p>
 
 ---
 
